@@ -12,7 +12,6 @@ from azure.storage.blob import (
 )
 from bs4 import BeautifulSoup, Tag
 
-
 class Azure_Storage:
     def __init__(self, ) -> None:
         self.connection_str = "DefaultEndpointsProtocol=https;AccountName=helpyoulearnstuff;AccountKey=REMOVED;EndpointSuffix=core.windows.net"
